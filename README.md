@@ -1,2 +1,2 @@
 # Demo-account
-This is a my first git account.
+This is a my first git repository.
